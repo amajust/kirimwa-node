@@ -1,0 +1,47 @@
+{
+  "name": "kirimwa",
+  "version": "0.1.0",
+  "description": "Node.js client for the KirimWA WhatsApp Gateway & OTP API (https://kirimwa.cloud)",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "whatsapp",
+    "whatsapp-gateway",
+    "whatsapp-api",
+    "otp",
+    "gateway",
+    "api",
+    "kirimwa",
+    "notification",
+    "indonesia",
+    "nextjs"
+  ],
+  "license": "MIT",
+  "homepage": "https://kirimwa.cloud",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amajust/kirimwa-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amajust/kirimwa-node/issues"
+  }
+}
